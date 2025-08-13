@@ -1,7 +1,7 @@
 <div align="center">
 
 # ​ Wassup! Ankit here....
-![Coding](./wotakai2.gif)
+![Coding](./ad.gif)
 
 Aspiring Software Engineer | AI & Cloud Enthusiast | Lifelong Learner  
 I’m passionate about **AI, Machine Learning, Quantum Computing, Docker, and Kubernetes**.
