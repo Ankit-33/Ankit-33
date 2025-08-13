@@ -1,6 +1,6 @@
 <div align="center">
 
-# ​ Namaskaram! I'm Ankit Singh Dasauni
+# ​ Wassup! Ankit here....
 ![Coding](./wotakai2.gif)
 
 Aspiring Software Engineer | AI & Cloud Enthusiast | Lifelong Learner  
